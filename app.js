@@ -1,6 +1,5 @@
-// =====================================================================
+
 // TASK 1: Function accepting variable arguments, multiplies and returns
-// =====================================================================
 function multiplyArguments(...args) {
     if (args.length === 0) return 0; // Handle empty case
     
@@ -14,9 +13,8 @@ const multiplicationResult = multiplyArguments(5, 10, 2);
 console.log("Task 1 - Multiplication Result (5 * 10 * 2):", multiplicationResult);
 
 
-// =====================================================================
+
 // TASK 2: Remote API call, transform data, and plot Bar Chart
-// =====================================================================
 async function fetchAndVisualizeData() {
     try {
         console.log("Fetching data from API...");
@@ -26,7 +24,7 @@ async function fetchAndVisualizeData() {
         const usersData = await response.json();
 
         // 2. Transform the data for the chart
-        // We will plot the length of each user's full name. 
+        // then plot the length of each user's full name. 
         // TFJS-vis requires an array of objects with 'index' (x-axis) and 'value' (y-axis).
         const chartData = usersData.map(user => {
             return {
